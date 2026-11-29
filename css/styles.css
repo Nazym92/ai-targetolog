@@ -868,3 +868,16 @@ body.no-scroll { overflow: hidden; }
 .doc__card p { margin-bottom: 6px; }
 .doc__back-bottom { margin-top: 40px !important; text-align: center; }
 .doc__back-bottom .btn { text-decoration: none; color: #fff; }
+
+/* Марка «Осталось 3 места по спец цене» — чуть крупнее, чтобы влезла строка «по спец цене» */
+.seats-stamp__in { width: 96px; height: 96px; }
+.seats-stamp__note { font-style: normal; font-size: 9.5px; font-weight: 800; margin-top: 3px; letter-spacing: .02em; }
+.seats-stamp--btn .seats-stamp__in { width: 68px; height: 68px; }
+.seats-stamp--btn .seats-stamp__in b { margin: 1px 0; }
+.seats-stamp--btn .seats-stamp__note { font-size: 7px; margin-top: 2px; }
+@media (max-width: 640px) {
+  .seats-stamp__in { width: 84px; height: 84px; }
+  .seats-stamp__note { font-size: 8.5px; }
+  .seats-stamp--btn .seats-stamp__in { width: 58px; height: 58px; }
+  .seats-stamp--btn .seats-stamp__note { font-size: 6.5px; }
+}
