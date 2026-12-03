@@ -177,6 +177,27 @@
     success.hidden = false;
   });
 
+  /* ---------- Таймер «Спец цена активна до завтра» ----------
+     Каждый день отсчитывает время до полуночи (по часам посетителя),
+     в полночь сам начинает новый отсчёт. */
+  var timers = document.querySelectorAll("[data-deal-timer]");
+  if (timers.length) {
+    var pad = function (n) { return (n < 10 ? "0" : "") + n; };
+    var tick = function () {
+      var now = new Date();
+      var end = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 0, 0, 0);
+      var left = Math.max(0, Math.floor((end - now) / 1000));
+      var h = pad(Math.floor(left / 3600)), m = pad(Math.floor(left % 3600 / 60)), s = pad(left % 60);
+      timers.forEach(function (el) {
+        el.querySelector("[data-h]").textContent = h;
+        el.querySelector("[data-m]").textContent = m;
+        el.querySelector("[data-s]").textContent = s;
+      });
+    };
+    tick();
+    setInterval(tick, 1000);
+  }
+
   /* ---------- Год в подвале ---------- */
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();

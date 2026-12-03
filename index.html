@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/styles.css?v=33">
+  <link rel="stylesheet" href="css/styles.css?v=34">
 
   <!-- Структурированные данные для поисковиков (курс). Цену меняйте и здесь. -->
   <script type="application/ld+json">
@@ -64,7 +64,6 @@
     "hasCourseInstance": {
       "@type": "CourseInstance",
       "courseMode": "online",
-      "startDate": "2026-12-02",
       "courseWorkload": "P6M"
     }
   }
@@ -112,7 +111,7 @@
         <div class="hero__content">
           <div class="badge reveal">
             <span class="badge__dot"></span>
-            Онлайн-курс · Старт 2 декабря
+            Онлайн-курс
           </div>
 
           <h1 class="hero__title reveal">
@@ -137,7 +136,6 @@
             <li><strong>23</strong> урока</li>
             <li><strong>6</strong> месяцев доступа</li>
             <li><strong>Промпты</strong> и инструкции</li>
-            <li><strong>2 декабря</strong> старт</li>
           </ul>
         </div>
 
@@ -359,7 +357,11 @@
 
         <!-- Кнопки под программой: «Оплатить» (Kaspi) и «Отправить чек» (WhatsApp) -->
         <div class="program__cta reveal">
-          <a href="https://pay.kaspi.kz/pay/xpdiifes" target="_blank" rel="noopener" class="btn btn--primary btn--lg btn--pulse btn--stack"><span class="seats-stamp seats-stamp--btn" aria-label="Осталось 3 места по спец цене"><span class="seats-stamp__in"><small>Осталось</small><b>3</b><small>места</small><i class="seats-stamp__note">по спец цене</i></span></span><span class="btn__main">Оплатить</span><span class="btn__sub">44 990 тенге</span></a>
+          <div class="deal-timer" data-deal-timer>
+            <span class="deal-timer__label"><span class="deal-timer__dot"></span>Спец цена активна до завтра</span>
+            <span class="deal-timer__clock" aria-label="Осталось до конца акции"><b data-h>00</b><i>:</i><b data-m>00</b><i>:</i><b data-s>00</b></span>
+          </div>
+          <a href="https://pay.kaspi.kz/pay/xpdiifes" target="_blank" rel="noopener" class="btn btn--primary btn--lg btn--pulse btn--stack"><span class="btn__main">Оплатить</span><span class="btn__sub">44 990 тенге</span></a>
           <a href="https://wa.me/77764273678?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9E%D1%82%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D1%8F%D1%8E%20%D1%87%D0%B5%D0%BA%20%D0%BE%D0%B1%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B5%20%D0%BA%D1%83%D1%80%D1%81%D0%B0%20%C2%AB%D0%98%D0%98-%D1%82%D0%B0%D1%80%D0%B3%D0%B5%D1%82%D0%BE%D0%BB%D0%BE%D0%B3%C2%BB." target="_blank" rel="noopener" class="btn btn--ghost btn--lg">Отправить чек</a>
           <p class="offer-note">Оплачивая курс, вы соглашаетесь с условиями <a href="oferta.html" target="_blank">договора публичной оферты</a></p>
         </div>
@@ -428,6 +430,10 @@
         <div class="section__head section__head--center reveal">
           <span class="eyebrow">Стоимость</span>
           <h2 class="section__title">Стоимость обучения</h2>
+          <div class="deal-timer" data-deal-timer>
+            <span class="deal-timer__label"><span class="deal-timer__dot"></span>Спец цена активна до завтра</span>
+            <span class="deal-timer__clock" aria-label="Осталось до конца акции"><b data-h>00</b><i>:</i><b data-m>00</b><i>:</i><b data-s>00</b></span>
+          </div>
         </div>
 
         <!-- Тарифы: две карточки. Каждая — блок <div class="price ...">. -->
@@ -436,7 +442,7 @@
         <!-- ТАРИФ 1: Базовый -->
         <div class="price reveal">
           <div class="price__border" aria-hidden="true"></div>
-          <span class="seats-stamp" aria-label="Осталось 3 места по спец цене"><span class="seats-stamp__in"><small>Осталось</small><b>3</b><small>места</small><i class="seats-stamp__note">по спец цене</i></span></span>
+
           <div class="price__inner">
             <div class="price__top">
               <span class="price__name">Базовый</span>
@@ -449,7 +455,6 @@
               <s class="price__old">69 000 тенге</s>
             </div>
 
-            <div class="price__start">🚀 Старт 2 декабря</div>
             <ul class="price__list">
               <li>6 модулей, 23 урока</li>
               <li>Видеоуроки</li>
@@ -468,7 +473,7 @@
         <!-- ТАРИФ 2: С обратной связью -->
         <div class="price price--feedback reveal">
           <div class="price__border" aria-hidden="true"></div>
-          <span class="seats-stamp" aria-label="Осталось 3 места по спец цене"><span class="seats-stamp__in"><small>Осталось</small><b>3</b><small>места</small><i class="seats-stamp__note">по спец цене</i></span></span>
+
           <div class="price__inner">
             <div class="price__top">
               <span class="price__name">С обратной связью</span>
@@ -481,7 +486,6 @@
               <s class="price__old">89 000 тенге</s>
             </div>
 
-            <div class="price__start">🚀 Старт 2 декабря</div>
             <ul class="price__list">
               <li>Всё из тарифа «Базовый»</li>
               <li>6 модулей, 23 видеоурока</li>
@@ -511,10 +515,6 @@
         </div>
 
         <div class="faq">
-          <div class="faq__item reveal">
-            <button class="faq__q" aria-expanded="false">Когда старт курса?<span class="faq__icon" aria-hidden="true"></span></button>
-            <div class="faq__a"><p>Старт обучения — 2 декабря.</p></div>
-          </div>
 
           <div class="faq__item reveal">
             <button class="faq__q" aria-expanded="false">В каком формате проходит обучение?<span class="faq__icon" aria-hidden="true"></span></button>
@@ -622,7 +622,7 @@
     </div>
   </div>
 
-  <script src="js/config.js?v=33"></script>
-  <script src="js/main.js?v=33"></script>
+  <script src="js/config.js?v=34"></script>
+  <script src="js/main.js?v=34"></script>
 </body>
 </html>
