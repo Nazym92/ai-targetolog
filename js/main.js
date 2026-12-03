@@ -198,6 +198,35 @@
     setInterval(tick, 1000);
   }
 
+  /* ---------- Лента роликов: играют только видимые, по нажатию — со звуком ---------- */
+  var reels = document.querySelector("[data-reels]");
+  if (reels) {
+    var vids = reels.querySelectorAll("video");
+    if ("IntersectionObserver" in window) {
+      var vio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); }
+          else e.target.pause();
+        });
+      }, { threshold: 0.2 });
+      vids.forEach(function (v) { vio.observe(v); });
+    }
+    var modal = document.querySelector("[data-reel-modal]");
+    var mv = modal.querySelector("video");
+    var closeModal = function () { mv.pause(); mv.removeAttribute("src"); mv.load(); modal.hidden = true; reels.classList.remove("is-paused"); document.body.style.overflow = ""; };
+    reels.addEventListener("click", function (e) {
+      var card = e.target.closest("[data-reel]");
+      if (!card) return;
+      mv.src = card.getAttribute("data-reel"); mv.muted = false;
+      modal.hidden = false; reels.classList.add("is-paused"); document.body.style.overflow = "hidden";
+      var p = mv.play(); if (p && p.catch) p.catch(function () {});
+    });
+    modal.addEventListener("click", function (e) { if (e.target === modal || e.target.closest(".reel-modal__close")) closeModal(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !modal.hidden) closeModal(); });
+    reels.addEventListener("touchstart", function () { reels.classList.add("is-paused"); }, { passive: true });
+    reels.addEventListener("touchend", function () { if (modal.hidden) reels.classList.remove("is-paused"); });
+  }
+
   /* ---------- Год в подвале ---------- */
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
