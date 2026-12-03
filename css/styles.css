@@ -906,3 +906,47 @@ body.no-scroll { overflow: hidden; }
   .deal-timer__label { font-size: 14px; }
   .deal-timer__clock b { min-width: 36px; font-size: 16px; }
 }
+
+/* ===== Блок-триггер «Научишься делать с ИИ» с картинкой ===== */
+.promo__inner { display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center; }
+.promo__list { list-style: none; padding: 0; margin: 28px 0 32px; display: grid; gap: 14px; }
+.promo__list li {
+  display: flex; align-items: center; gap: 14px; padding: 14px 18px;
+  border-radius: 18px; border: 1px solid var(--line-2); background: rgba(255,255,255,.03);
+  font-size: 17px; color: #d6d7e0;
+}
+.promo__list strong { color: #fff; }
+.promo__ico {
+  flex: none; width: 44px; height: 44px; border-radius: 14px; display: grid; place-items: center; font-size: 22px;
+  background: linear-gradient(135deg, rgba(139,92,246,.35), rgba(59,130,246,.25)); border: 1px solid rgba(167,139,250,.35);
+}
+.promo__art { position: relative; justify-self: center; width: 100%; max-width: 400px; }
+.promo__art img {
+  display: block; width: 100%; height: auto; border-radius: 28px;
+  border: 1px solid rgba(167,139,250,.35);
+  box-shadow: 0 30px 80px rgba(124,58,237,.35), 0 0 0 8px rgba(139,92,246,.08);
+  animation: shotFloat 7s ease-in-out infinite;
+}
+.promo__chip {
+  position: absolute; padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 700; white-space: nowrap;
+  color: #fff; background: rgba(17,19,24,.85); border: 1px solid rgba(167,139,250,.45);
+  box-shadow: 0 10px 30px rgba(0,0,0,.4); backdrop-filter: blur(6px);
+  animation: stampFloat 6s ease-in-out infinite;
+}
+.promo__chip--1 { top: 8%;  left: -14%; --r: -6deg; }
+.promo__chip--2 { top: 38%; right: -12%; --r: 5deg; animation-delay: -1.5s; }
+.promo__chip--3 { bottom: 22%; left: -16%; --r: 4deg; animation-delay: -3s; }
+.promo__chip--4 { bottom: 4%; right: -8%; --r: -5deg; animation-delay: -4.5s; }
+@media (max-width: 900px) {
+  .promo__inner { grid-template-columns: 1fr; gap: 40px; }
+  .promo__art { max-width: 320px; }
+  .promo__chip { font-size: 12px; padding: 6px 11px; }
+  .promo__chip--1 { left: -6%; } .promo__chip--2 { right: -6%; }
+  .promo__chip--3 { left: -8%; } .promo__chip--4 { right: -4%; }
+  .promo__list li { font-size: 16px; padding: 12px 14px; }
+  .promo .btn { width: 100%; }
+}
+.promo__art img { --r: 2deg; }
+.promo { overflow-x: clip; }
+.promo__chip--2 { right: -5%; } .promo__chip--4 { right: -3%; }
+@media (max-width: 900px) { .promo__chip--2 { right: -3%; } .promo__chip--4 { right: -2%; } }
