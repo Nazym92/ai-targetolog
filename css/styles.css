@@ -989,3 +989,5 @@ body.no-scroll { overflow: hidden; }
   .aud__txt h3 { font-size: 15px; }
   .aud__txt p { font-size: 13px; }
 }
+.aud-grid { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 900px) { .aud-grid { grid-template-columns: repeat(2, 1fr); } }
