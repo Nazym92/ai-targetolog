@@ -991,3 +991,5 @@ body.no-scroll { overflow: hidden; }
 }
 .aud-grid { grid-template-columns: repeat(4, 1fr); }
 @media (max-width: 900px) { .aud-grid { grid-template-columns: repeat(2, 1fr); } }
+.skill__num--ico { font-size: 24px; }
+@media (max-width: 640px) { .skill__num--ico { font-size: 21px; } }
