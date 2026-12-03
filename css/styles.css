@@ -966,3 +966,26 @@ body.no-scroll { overflow: hidden; }
 .need-card p { margin: 0; color: var(--muted); font-size: 16px; line-height: 1.6; }
 .need-card strong { color: #fde047; }
 @media (max-width: 640px) { .needs__grid { grid-template-columns: 1fr; } }
+
+/* ===== «Для кого этот курс» — компактные карточки ===== */
+.aud-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.aud {
+  display: flex; align-items: center; gap: 16px; padding: 18px 20px;
+  border-radius: 22px; background: var(--bg-2); border: 1px solid var(--line);
+  transition: border-color .3s, transform .3s;
+}
+.aud:hover { border-color: rgba(167,139,250,.4); transform: translateY(-3px); }
+.aud__ico {
+  flex: none; width: 54px; height: 54px; border-radius: 16px; display: grid; place-items: center; font-size: 28px;
+  background: linear-gradient(135deg, rgba(139,92,246,.30), rgba(59,130,246,.18)); border: 1px solid rgba(167,139,250,.3);
+}
+.aud__txt h3 { font-size: 17px; line-height: 1.2; margin: 0 0 4px; }
+.aud__txt p { margin: 0; font-size: 14.5px; line-height: 1.35; color: var(--muted); }
+@media (max-width: 900px) { .aud-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .aud-grid { gap: 10px; }
+  .aud { flex-direction: column; align-items: flex-start; gap: 10px; padding: 14px; border-radius: 18px; }
+  .aud__ico { width: 44px; height: 44px; font-size: 23px; border-radius: 13px; }
+  .aud__txt h3 { font-size: 15px; }
+  .aud__txt p { font-size: 13px; }
+}
