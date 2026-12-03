@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="css/styles.css?v=43">
+  <link rel="stylesheet" href="css/styles.css?v=44">
 
   <!-- Структурированные данные для поисковиков (курс). Цену меняйте и здесь. -->
   <script type="application/ld+json">
@@ -241,7 +241,7 @@
     </section>
 
     <!-- ================= РОЛИКИ, КОТОРЫЕ ТЫ СМОНТИРУЕШЬ =================
-         Видео лежат в папке videos/. Чтобы добавить ролик — скопируйте блок <button class="reel">
+         Видео лежат в папке videos/. Чтобы добавить ролик — скопируйте блок <div class="reel">
          в ОБЕ половины ленты (вторая половина нужна для бесконечной прокрутки). -->
     <section class="section reels-sec" id="reels">
       <div class="container">
@@ -258,106 +258,81 @@
       </div>
       <div class="reels" data-reels>
         <div class="reels__track">
-            <button type="button" class="reel" data-reel="videos/work-1.mp4">
-              <video src="videos/work-1.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            <div class="reel">
+              <video src="videos/work-1.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Говорящая голова</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-2.mp4">
-              <video src="videos/work-2.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel">
+              <video src="videos/work-2.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Монтаж с титрами</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-3.mp4">
-              <video src="videos/work-3.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel">
+              <video src="videos/work-3.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">ИИ-мультфильм</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-1.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-1.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-1.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Говорящая голова</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-2.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-2.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-2.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Монтаж с титрами</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-3.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-3.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-3.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">ИИ-мультфильм</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-1.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-1.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-1.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Говорящая голова</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-2.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-2.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-2.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Монтаж с титрами</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-3.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-3.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-3.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">ИИ-мультфильм</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-1.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-1.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-1.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Говорящая голова</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-2.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-2.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-2.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Монтаж с титрами</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-3.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-3.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-3.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">ИИ-мультфильм</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-1.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-1.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-1.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Говорящая голова</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-2.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-2.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-2.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Монтаж с титрами</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-3.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-3.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-3.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">ИИ-мультфильм</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-1.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-1.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-1.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Говорящая голова</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-2.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-2.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-2.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">Монтаж с титрами</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
-            <button type="button" class="reel" data-reel="videos/work-3.mp4" aria-hidden="true" tabindex="-1">
-              <video src="videos/work-3.mp4#t=0.1" muted loop playsinline preload="metadata"></video>
+            </div>
+            <div class="reel" aria-hidden="true">
+              <video src="videos/work-3.mp4" muted loop playsinline preload="metadata"></video>
               <span class="reel__tag">ИИ-мультфильм</span>
-              <span class="reel__play" aria-hidden="true"></span>
-            </button>
+            </div>
         </div>
       </div>
-      <p class="reels-hint">Нажмите на ролик, чтобы посмотреть со звуком</p>
     </section>
-
-    <!-- Окно просмотра ролика со звуком -->
-    <div class="reel-modal" data-reel-modal hidden>
-      <button type="button" class="reel-modal__close" aria-label="Закрыть">×</button>
-      <video controls playsinline></video>
-    </div>
 
     <!-- ================= 4. ПРОГРАММА КУРСА =================
          Каждый модуль — блок <article class="module">.
@@ -758,7 +733,7 @@
     </div>
   </div>
 
-  <script src="js/config.js?v=43"></script>
-  <script src="js/main.js?v=43"></script>
+  <script src="js/config.js?v=44"></script>
+  <script src="js/main.js?v=44"></script>
 </body>
 </html>

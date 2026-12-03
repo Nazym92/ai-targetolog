@@ -1042,3 +1042,5 @@ body.no-scroll { overflow: hidden; }
 .promo__inner { grid-template-columns: 1fr; max-width: 760px; }
 /* Защита от горизонтальной прокрутки на телефонах */
 html, body { overflow-x: hidden; }
+.reel { cursor: default; }
+.reel:hover { transform: none; }
