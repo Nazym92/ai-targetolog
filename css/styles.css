@@ -1037,3 +1037,8 @@ body.no-scroll { overflow: hidden; }
 .reel-modal video { max-height: 88vh; max-width: 100%; border-radius: 20px; background: #000; }
 .reel-modal__close { position: absolute; top: 16px; right: 18px; width: 44px; height: 44px; border-radius: 50%; font-size: 28px; line-height: 1; color: #fff; background: rgba(255,255,255,.12); }
 .reel__tag { white-space: nowrap; max-width: calc(100% - 20px); overflow: hidden; text-overflow: ellipsis; }
+
+/* Блок «Научишься» без картинки — одна колонка по центру */
+.promo__inner { grid-template-columns: 1fr; max-width: 760px; }
+/* Защита от горизонтальной прокрутки на телефонах */
+html, body { overflow-x: hidden; }
