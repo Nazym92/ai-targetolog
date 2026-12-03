@@ -215,6 +215,26 @@
     reels.addEventListener("touchend", function () { reels.classList.remove("is-paused"); });
   }
 
+  /* ---------- Meta Pixel: события нажатия на кнопки оплаты ----------
+     data-pixel="basic"    → тариф без обратной связи (Базовый)
+     data-pixel="feedback" → тариф с обратной связью
+     В Events Manager увидите:
+       • Pay_Basic_Tariff / Pay_Feedback_Tariff — отдельные события по каждому тарифу;
+       • InitiateCheckout — стандартное событие (для оптимизации рекламы), с названием тарифа и суммой. */
+  var PIXEL_TARIFFS = {
+    basic:    { event: "Pay_Basic_Tariff",    name: "Тариф без обратной связи", value: 44990 },
+    feedback: { event: "Pay_Feedback_Tariff", name: "Тариф с обратной связью",  value: 64990 }
+  };
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest("[data-pixel]");
+    if (!btn || typeof window.fbq !== "function") return;
+    var t = PIXEL_TARIFFS[btn.getAttribute("data-pixel")];
+    if (!t) return;
+    var params = { content_name: t.name, value: t.value, currency: "KZT" };
+    window.fbq("trackCustom", t.event, params);
+    window.fbq("track", "InitiateCheckout", params);
+  });
+
   /* ---------- Год в подвале ---------- */
   var year = document.getElementById("year");
   if (year) year.textContent = new Date().getFullYear();
